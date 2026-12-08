@@ -42,11 +42,11 @@ Status berikut merupakan catatan awal dan akan diperbarui berdasarkan hasil peng
 | ---------------------- | --------------------------------------------- |
 | Panel Webmin           | Berhasil diakses sebelumnya                   |
 | Web server Apache      | Website uji berhasil diakses sebelumnya       |
-| DNS server             | Belum diverifikasi                            |
-| SMTP / mail server     | Belum diverifikasi                            |
-| Database server        | Belum diverifikasi                            |
-| FTP server             | Belum diverifikasi                            |
-| Prometheus dan Grafana | Instalasi sebelumnya perlu diverifikasi ulang |
+| DNS server             | Sudah diverifikasi                            |
+| SMTP / mail server     | Sudah diverifikasi                            |
+| Database server        | Sudah diverifikasi                            |
+| FTP server             | Sudah diverifikasi                            |
+| Prometheus dan Grafana | Instalasi sudah diverifikasi ulang            |
 
 ## 5. Dokumentasi
 
