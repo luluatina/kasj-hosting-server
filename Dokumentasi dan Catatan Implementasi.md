@@ -1,4 +1,4 @@
-# DOKUMENTASI TEKNIS & CATATAN IMPLEMENTASI
+# LAPORAN, DOKUMENTASI TEKNIS & CATATAN IMPLEMENTASI
 
 Dokumen ini merangkum lingkungan server, konfigurasi operasional, layanan jaringan, metode akses, hasil pengujian, serta catatan troubleshooting selama implementasi praktikum KASJ menggunakan Ubuntu Server pada Oracle VirtualBox. Dokumen ini juga digunakan sebagai panduan teknis untuk menjelaskan cara kerja sistem saat responsi kelompok.
 
